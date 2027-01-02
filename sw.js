@@ -1,4 +1,4 @@
-const CACHE='speak-v4-661909204a79'
+const CACHE='speak-v4-3fd1abd9b17d'
 const root=new URL('./',self.location.href)
 const url=file=>new URL(file,root).href
 const assets=['manifest.json','icon-180.png','icon-512.png']
